@@ -1,0 +1,38 @@
+
+body{
+    background-color: pink;
+    
+}
+div{
+    width: 350px;
+    height: 80vh;
+    background-color: rgb(235, 126, 144);
+    border-radius: 20px;
+    border: 10px dashed rgb(221, 28, 95);
+    padding: 30px;
+    margin: auto;
+    
+}
+#inp{
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+#add-btn{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(207, 50, 102);
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+h1{
+    color: rgb(49, 49, 49);
+    font-family: 'Trebuchet MS', sans-serif;
+}
+li{
+    list-style-image: url('icons8-flower-15.png');
+    color: de;
+}
